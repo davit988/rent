@@ -1,0 +1,117 @@
+.head {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.leftHeader {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  row-gap: 50px;
+  padding: 0px 0px 0px 80px;
+  width: 690px;
+  height: 622px;
+}
+
+.headText {
+  max-width: 610px;
+}
+
+.leftHeader h1 {
+  font-weight: 600;
+  font-size: 46px;
+  line-height: 120%;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.leftHeader p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #999;
+}
+
+.buttLearn {
+  color: #fff;
+  border: 1px solid #262626;
+  background: transparent;
+  border-radius: 8px;
+  padding: 14px 20px;
+  margin-right: 16px;
+}
+
+.butt {
+  color: #fff;
+  border-radius: 8px;
+  padding: 14px 20px;
+  background-color: #703bf7;
+}
+
+.headerInfo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 16px;
+}
+
+.info {
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 14px 20px;
+  background: #1a1a1a;
+  width: 192px;
+  height: 99px;
+}
+
+.info h3 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 150%;
+  color: #fff;
+}
+
+.info p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #999;
+}
+
+.dream {
+  position: absolute;
+  top: 20%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+}
+
+.headEnd {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  box-shadow: 0 0 0 6px #191919;
+  border: 1px solid #262626;
+}
+
+.headd {
+  position: relative;
+  text-align: center;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 30px 16px;
+  width: 347px;
+  height: 160px;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.arrow {
+  position: absolute;
+  top: 20%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+}
