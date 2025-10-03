@@ -36,3 +36,42 @@ export let head = [
     png: "./src/assets/Photo/Icon Container (3).png",
   },
 ];
+
+export let buyvila = [
+  {
+    img: "./src/assets/Photo/Image (7).png",
+    head: "Seaside Serenity Villa",
+    read: "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood...",
+    bed: "4-Bedroom",
+    bath: "3-Bathroom",
+    vila: "Villa",
+    price: "$550,000",
+    icon1: "./src/assets/Photo/Icon (4).png",
+    icon2: "./src/assets/Photo/Icon (5).png",
+    icon3: "./src/assets/Photo/Icon (6).png",
+  },
+  {
+    img: "./src/assets/Photo/Image (8).png",
+    head: "Metropolitan Haven",
+    read: "A chic and fully-furnished 2-bedroom apartment with panoramic city views...",
+    bed: "2-Bedroom",
+    bath: "2-Bathroom",
+    vila: "Villa",
+    price: "$550,000",
+    icon1: "./src/assets/Photo/Icon (4).png",
+    icon2: "./src/assets/Photo/Icon (5).png",
+    icon3: "./src/assets/Photo/Icon (6).png",
+  },
+  {
+    img: "./src/assets/Photo/Image (9).png",
+    head: "Rustic Retreat Cottage",
+    read: "An elegant 3-bedroom, 2.5-bathroom townhouse in a gated community...",
+    bed: "3-Bedroom",
+    bath: "3-Bathroom",
+    vila: "Villa",
+    price: "$550,000",
+    icon1: "./src/assets/Photo/Icon (4).png",
+    icon2: "./src/assets/Photo/Icon (5).png",
+    icon3: "./src/assets/Photo/Icon (6).png",
+  },
+];

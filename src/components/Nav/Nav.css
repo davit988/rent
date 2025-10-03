@@ -21,11 +21,21 @@ ul :first-child {
   padding: 12px 20px;
 }
 
+ul :first-child:hover {
+  background: transparent;
+  border-color: #8254f8;
+}
+
 ul li {
   cursor: pointer;
   font-weight: 500;
   font-size: 14px;
   line-height: 150%;
+  transition: all 0.5s linear;
+}
+
+ul li:hover {
+  color: #8254f8;
 }
 
 .navRight button {
@@ -37,4 +47,12 @@ ul li {
   font-weight: 500;
   font-size: 14px;
   line-height: 150%;
+  cursor: pointer;
+  transition: all 0.5s linear;
+}
+
+.navRight button:hover {
+  background: transparent;
+  border-color: #8254f8;
+  color: #8254f8;
 }

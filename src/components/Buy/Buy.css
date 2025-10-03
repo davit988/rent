@@ -1,0 +1,39 @@
+.buy {
+  margin-top: 120px;
+}
+
+.properties {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  column-gap: 150px;
+}
+.prop {
+  max-width: 975px;
+}
+
+.prop h2 {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 150%;
+  color: #fff;
+}
+
+.prop p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #999;
+}
+
+.properties button {
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 14px 20px;
+  height: 49px;
+  background: #1a1a1a;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  color: #fff;
+}

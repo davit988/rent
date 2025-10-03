@@ -1,0 +1,115 @@
+.vilabuy {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.rent {
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 30px;
+  width: 413px;
+  background: #141414;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 24px;
+  transition: all 0.5s linear;
+}
+
+.rent:hover {
+  transform: scale(1.1);
+}
+
+.vilaImg {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.vilaImg img {
+  transition: all 0.5s linear;
+}
+
+.vilaImg img:hover {
+  transform: scale(1.1);
+}
+
+.read h2 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 150%;
+  color: #fff;
+}
+
+.read P {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: #999;
+}
+
+.roomInfo {
+  display: flex;
+  gap: 6px;
+  justify-content: start;
+  align-items: center;
+}
+
+.room {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  border: 1px solid #262626;
+  border-radius: 28px;
+  padding: 6px 14px;
+  height: 33px;
+  background: #1a1a1a;
+}
+
+.room P {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  color: #fff;
+}
+
+.endBuy {
+  display: flex;
+  justify-content: start;
+  align-items: end;
+}
+
+.endBuy p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 150%;
+  color: #fff;
+}
+
+.price :first-child {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  color: #999;
+}
+
+.endBuy button {
+  border-radius: 8px;
+  padding: 14px 20px;
+  width: 227px;
+  height: 49px;
+  background: #703bf7;
+  color: #fff;
+  margin-left: 40px;
+  border: 1px solid transparent;
+  transition: all 0.5s linear;
+}
+
+.endBuy button:hover {
+  color: #703bf7;
+  border-color: #703bf7;
+  background: transparent;
+}
